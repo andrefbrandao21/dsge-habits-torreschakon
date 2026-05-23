@@ -1,0 +1,13 @@
+# Dynare — build e artefatos gerados automaticamente
+output/dynare_build/
++model3_*/
+model3_phi*.mod
+*.log
+
+# Resultados binários (grandes, reproduzíveis rodando o script)
+output/results/
+
+# MATLAB
+*.asv
+*.m~
+slprj/

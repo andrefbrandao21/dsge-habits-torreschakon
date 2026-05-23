@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Rodar analise_habitos",
+            "type": "process",
+            "command": "matlab",
+            "args": [
+                "-batch",
+                "cd('${workspaceFolder}\\src'); analise_habitos"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        }
+    ]
+}
