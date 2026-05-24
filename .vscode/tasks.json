@@ -7,7 +7,7 @@
             "command": "matlab",
             "args": [
                 "-batch",
-                "cd('${workspaceFolder}\\src'); analise_habitos"
+                "cd('${workspaceFolder}'); main"
             ],
             "group": {
                 "kind": "build",
